@@ -1,0 +1,3 @@
+document.querySelectorAll('nav a').forEach(a=>a.onclick=e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});});
+const obs=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'translateY(0)'}],{duration:700,fill:'forwards'});}}));
+document.querySelectorAll('section').forEach(s=>obs.observe(s));

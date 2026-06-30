@@ -1,0 +1,1 @@
+Replace assets/profile1.jpg, profile2.jpg and profile3.jpg with your own photos.

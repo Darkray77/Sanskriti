@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Poppins, sans-serif;
+  background: #09091b;
+  color: #fff;
+  overflow-x: hidden;
+}
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 8%;
+  background: rgba(9, 9, 27, 0.6);
+  backdrop-filter: blur(12px);
+}
+ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #fff;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  align-items: center;
+  padding: 0 8%;
+}
+.left h1 {
+  font-size: 4rem;
+}
+.left span {
+  background: linear-gradient(90deg, #ff4fd8, #6cf, #ffd54a);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 20px;
+  background: #333;
+  border: 4px solid #fff2;
+  transition: 0.4s;
+}
+.gallery img:nth-child(3) {
+  grid-column: 1/3;
+}
+.gallery img:hover {
+  transform: translateY(-10px) rotate(2deg);
+}
+section {
+  padding: 110px 8%;
+}
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+article {
+  background: linear-gradient(135deg, #6c63ff55, #00d4ff33);
+  padding: 25px;
+  border-radius: 18px;
+}
+.bg span {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(90px);
+  animation: f 10s infinite alternate;
+}
+.bg span:nth-child(1) {
+  width: 300px;
+  height: 300px;
+  background: #ff00c8;
+  top: -50px;
+  left: -50px;
+}
+.bg span:nth-child(2) {
+  width: 350px;
+  height: 350px;
+  background: #00e1ff;
+  right: -70px;
+  top: 20%;
+}
+.bg span:nth-child(3) {
+  width: 300px;
+  height: 300px;
+  background: #ffb300;
+  bottom: -50px;
+  left: 30%;
+}
+@keyframes f {
+  to {
+    transform: translateY(60px) translateX(40px);
+  }
+}
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .left h1 {
+    font-size: 2.5rem;
+  }
+}
